@@ -1,2 +1,0 @@
-# rxjava
-Proyecto React
